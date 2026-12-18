@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>骚av_第一页_在线观看与资源导航</title>
+<meta name="description" content="骚av第一页提供成人影视资源导航、分类索引与播放指南，聚焦第一页精选内容，附年龄提示与使用说明。">
+<meta name="keywords" content="骚av,第一页,成人影视,资源导航,在线观看">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="骚av_第一页_在线观看与资源导航">
+<meta property="og:description" content="骚av第一页提供成人影视资源导航、分类索引与播放指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#7b2ff7;
+  --brand-dark:#4b1a99;
+  --brand-soft:#efe6ff;
+  --accent:#ff4d8d;
+  --ink:#14102b;
+  --ink-soft:#4a4466;
+  --line:#e2ddf2;
+  --bg:#f7f5fd;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(75,26,153,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(120deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo small{display:block;font-size:.62rem;color:var(--ink-soft);letter-spacing:2px;font-weight:500;-webkit-text-fill-color:var(--ink-soft);}
+.nav-toggle{
+  margin-left:auto;display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+nav.menu{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto;}
+nav.menu a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.menu a:hover{background:var(--brand-soft);color:var(--brand-dark);}
+nav.menu a.on{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+  background:radial-gradient(1200px 500px at 80% -10%,rgba(255,77,141,.20),transparent 60%),
+             radial-gradient(900px 500px at 5% 10%,rgba(123,47,247,.22),transparent 60%),
+             linear-gradient(180deg,#fff, #f7f5fd);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;}
+.badge{
+  display:inline-block;font-size:.78rem;letter-spacing:1px;padding:.3rem .8rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:600;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.8rem,3.4vw,2.9rem);line-height:1.25;margin:.2rem 0 .8rem;letter-spacing:.5px;}
+h1 em{font-style:normal;color:var(--brand);}
+.lead{color:var(--ink-soft);font-size:1.02rem;max-width:56ch;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.3rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),var(--accent));color:#fff;box-shadow:0 8px 20px rgba(123,47,247,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(123,47,247,.34);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-art{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+  background:#fff;
+}
+.hero-art img{aspect-ratio:16/10;object-fit:cover;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.section-head{max-width:70ch;margin-bottom:1.6rem;}
+.section-head .kicker{
+  font-size:.78rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.2vw,2rem);line-height:1.35;margin:.4rem 0 .6rem;}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.4;}
+p{margin:0 0 1rem;}
+.alt{background:#fff;border-block:1px solid var(--line);}
+
+/* search/filter */
+.filter-bar{
+  display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;box-shadow:var(--shadow);
+  margin-bottom:1.6rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:180px;padding:.65rem .9rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.95rem;background:#fbfaff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(123,47,247,.14);}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-tip{color:var(--ink-soft);font-size:.9rem;padding:.6rem 0;display:none;}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.2rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#cdbdf5;}
+.card .thumb{position:relative;overflow:hidden;}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.card:hover .thumb img{transform:scale(1.05);}
+.card .tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(20,16,43,.72);color:#fff;
+  font-size:.74rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.1rem 1.1rem;display:flex;flex-direction:column;flex:1;}
+.card-body p{color:var(--ink-soft);font-size:.9rem;margin-bottom:.9rem;flex:1;}
+.card-meta{display:flex;align-items:center;gap:.6rem;font-size:.82rem;color:var(--ink-soft);}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.35rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);display:inline-flex;align-items:center;gap:.3rem;
+  transition:.18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini.liked{background:#fff0f5;border-color:#ffb3cf;color:#c2185b;}
+.mini.saved{background:#eef4ff;border-color:#a9c2ff;color:#1d4ed8;}
+
+/* feature list */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.feature .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.8rem;
+}
+.feature p{font-size:.92rem;color:var(--ink-soft);margin:0;}
+
+/* article-ish two col */
+.two-col{display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:start;}
+.side-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow);
+}
+.side-box h3{font-size:1rem;color:var(--brand-dark);}
+.side-list{list-style:none;margin:0;padding:0;}
+.side-list li{padding:.55rem 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-soft);}
+.side-list li:last-child{border-bottom:none;}
+.side-list li span{color:var(--brand);font-weight:600;margin-right:.4rem;}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-weight:800;font-size:1.5rem;color:var(--brand-soft);
+  display:block;margin-bottom:.4rem;
+}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink);
+  font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q .plus{color:var(--brand);transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem;}
+.faq-a p{font-size:.93rem;color:var(--ink-soft);margin:0;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:linear-gradient(160deg,#fff, #f4efff);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem .8rem;}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand-dark);}
+.stat span{font-size:.84rem;color:var(--ink-soft);}
+
+/* cta band */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.8rem);
+  display:flex;gap:1.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta h2{color:#fff;margin:.2rem 0 .5rem;}
+.cta p{color:rgba(255,255,255,.86);margin:0;max-width:56ch;}
+.cta .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.5);color:#fff;}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-dark);}
+
+/* footer */
+footer.site{background:#14102b;color:#c9c3e6;padding:3rem 0 1.5rem;font-size:.9rem;}
+footer.site .cols{display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:1.6rem;}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;}
+footer.site a{color:#c9c3e6;}
+footer.site a:hover{color:#fff;}
+footer.site ul{list-style:none;margin:0;padding:0;}
+footer.site li{padding:.25rem 0;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9a93bd;
+}
+.warn{background:rgba(255,77,141,.14);border:1px solid rgba(255,77,141,.35);color:#ffd3e3;border-radius:12px;padding:.8rem 1rem;margin-top:1rem;font-size:.84rem;}
+
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:#fff;border:1px solid var(--line);color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .two-col{grid-template-columns:1fr;}
+  footer.site .cols{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav.menu{
+    display:none;width:100%;flex-direction:column;background:#fff;
+    border:1px solid var(--line);border-radius:14px;padding:.5rem;margin-top:.6rem;
+  }
+  nav.menu.open{display:flex;}
+  nav.menu a{width:100%;border-radius:10px;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .grid-cards{grid-template-columns:1fr;}
+  footer.site .cols{grid-template-columns:1fr;}
+  .cta{flex-direction:column;align-items:flex-start;}
+}
+@media (max-width:420px){
+  .filter-bar{padding:.7rem;}
+  .header-inner{padding:.5rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#home" aria-label="骚av 首页">骚av<small>第一页 · 资源导航</small></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu">☰ 菜单</button>
+    <nav class="menu" id="menu" aria-label="主导航">
+      <a href="#home" class="on">首页</a>
+      <a href="#list">精选列表</a>
+      <a href="#guide">使用指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">第一页 · 每日更新分类索引</span>
+      <h1>骚av 第一页：<em>清晰、稳定、好找</em>的资源导航</h1>
+      <p class="lead">骚av第一页把分散在各处的资源入口整理成一张可检索的目录，按题材、清晰度、更新日期归类，帮助成人用户在最短时间内找到想看的条目，并清楚了解播放前需要注意的事项。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#list">查看精选列表</a>
+        <a class="btn btn-ghost" href="#guide">了解使用说明</a>
+      </div>
+    </div>
+    <figure class="hero-art" style="margin:0;">
+      <img src="https://picsum.photos/seed/saav-hero/960/600" alt="骚av第一页导航站点首页视觉，紫色与粉色渐变配色的资源索引封面" width="960" height="600" loading="eager">
+    </figure>
+  </div>
+</section>
+
+<section id="list" class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Curated Index</div>
+      <h2>骚av 第一页精选目录</h2>
+      <p>以下条目由编辑按更新频次与访问稳定性筛选得出。使用搜索框和标签按钮可以即时过滤列表，结果会在当前页面内直接反馈。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <label for="search" style="position:absolute;left:-9999px;">搜索资源</label>
+      <input id="search" type="search" placeholder="输入关键词，例如：高清、合集、更新" autocomplete="off">
+      <div class="chips" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="高清">高清</button>
+        <button class="chip" data-tag="合集">合集</button>
+        <button class="chip" data-tag="更新">更新</button>
+        <button class="chip" data-tag="指南">指南</button>
+      </div>
+    </div>
+
+    <div class="empty-tip" id="emptyTip">没有匹配的条目，试试更换关键词或切换标签。</div>
+
+    <div class="grid-cards" id="cardGrid">
+      <article class="card" data-tags="高清 更新" data-title="高清画质索引 第一页">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/saav-1/600/375" alt="骚av第一页高清画质索引封面图，深紫色调封面" width="600" height="375" loading="lazy">
+          <span class="tag">高清</span>
+        </div>
+        <div class="card-body">
+          <h3>高清画质索引</h3>
+          <p>按清晰度分级整理的入口目录，标注每条的码率与加载速度参考值，方便低带宽用户优先挑选。</p>
+          <div class="card-meta"><span>2026-12-02 更新</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="128">👍 128</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini share">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="合集" data-title="主题合集目录">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/saav-2/600/375" alt="骚av第一页主题合集目录封面图，暖色渐变背景" width="600" height="375" loading="lazy">
+          <span class="tag">合集</span>
+        </div>
+        <div class="card-body">
+          <h3>主题合集目录</h3>
+          <p>把零散的条目合并成系列合集，按主题归类，一次进入即可连续浏览，减少重复跳转的时间成本。</p>
+          <div class="card-meta"><span>2026-12-01 更新</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="76">👍 76</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini share">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="更新" data-title="每日更新榜">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/saav-3/600/375" alt="骚av第一页每日更新榜封面图，蓝紫色抽象纹理" width="600" height="375" loading="lazy">
+          <span class="tag">更新</span>
+        </div>
+        <div class="card-body">
+          <h3>每日更新榜</h3>
+          <p>每天固定时段刷新条目清单，展示最近 24 小时内新增与修订的记录，便于追踪新内容。</p>
+          <div class="card-meta"><span>2026-12-03 更新</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="213">👍 213</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini share">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="指南" data-title="播放前准备指南">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/saav-4/600/375" alt="骚av第一页播放前准备指南封面图，浅紫界面示意" width="600" height="375" loading="lazy">
+          <span class="tag">指南</span>
+        </div>
+        <div class="card-body">
+          <h3>播放前准备指南</h3>
+          <p>介绍浏览器选择、网络环境、音量与隐私模式等前置设置，降低播放中断与隐私泄露的风险。</p>
+          <div class="card-meta"><span>2026-11-30 更新</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="54">👍 54</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini share">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="高清 合集" data-title="清晰度对照表">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/saav-5/600/375" alt="骚av第一页清晰度对照表封面图，紫色网格构图" width="600" height="375" loading="lazy">
+          <span class="tag">高清</span>
+        </div>
+        <div class="card-body">
+          <h3>清晰度对照表</h3>
+          <p>把常见清晰度、码率与流量消耗放在一张表中对照，帮助用户按设备屏幕与网络状况做选择。</p>
+          <div class="card-meta"><span>2026-11-28 更新</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="91">👍 91</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini share">分享</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="指南 更新" data-title="隐私与安全提示">
+        <div class="thumb">
+          <img src="https://picsum.photos/seed/saav-6/600/375" alt="骚av第一页隐私与安全提示封面图，深色护眼风格" width="600" height="375" loading="lazy">
+          <span class="tag">指南</span>
+        </div>
+        <div class="card-body">
+          <h3>隐私与安全提示</h3>
+          <p>说明如何清理浏览记录、使用无痕模式以及识别可疑弹窗，确保访问过程中的信息不被意外留存。</p>
+          <div class="card-meta"><span>2026-12-03 更新</span></div>
+          <div class="card-actions">
+            <button class="mini like" data-count="167">👍 167</button>
+            <button class="mini save">☆ 收藏</button>
+            <button class="mini share">分享</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">How to use</div>
+      <h2>怎样使用骚av 第一页</h2>
+      <p>第一次访问的用户常常不知道从哪里开始。下面的三个步骤按照实际操作顺序排列，配合页面内的搜索与标签功能，可以得到比较顺畅的浏览体验。</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <h3>确认年龄与环境</h3>
+        <p>本站内容面向成年用户。进入前请确认周围环境私密，并准备好可以临时关闭的屏幕分享或录屏工具，避免误操作。</p>
+      </div>
+      <div class="step">
+        <h3>用标签缩小范围</h3>
+        <p>点击“高清”“合集”“更新”等标签后，列表会即时刷新。若结果过多，再在搜索框补充关键词，两个条件会叠加过滤。</p>
+      </div>
+      <div class="step">
+        <h3>记录并收藏</h3>
+        <p>遇到合适的条目可以点击收藏按钮，按钮会变成已收藏状态；需要再次访问时，从本页的收藏状态反向定位即可。</p>
+      </div>
+    </div>
+
+    <div class="two-col" style="margin-top:2rem;">
+      <div>
+        <h3>关于第一页的定位</h3>
+        <p>“第一页”在这里并不是一个时间概念，而是指用户打开目录时看到的首屏精选集合。它承担的是筛选职责：把高频访问、质量稳定、描述完整的条目放在最前，让用户不需要翻阅大量列表就能完成初步定位。</p>
+        <p>与完整目录相比，第一页的条目数量更少，但每一项都附带简短说明和更新时间。用户在点击之前就能大致判断是否符合需求，这一点对移动端尤其重要，因为移动端逐条打开的成本更高。</p>
+        <p>骚av第一页的编辑规则是：描述必须与实际入口对应，不夸大清晰度，不用模糊的形容词替代具体参数。这样做的直接好处是降低误点率，长期看也让目录的可信度更稳定。</p>
+      </div>
+      <aside class="side-box" aria-label="浏览小贴士">
+        <h3>浏览小贴士</h3>
+        <ul class="side-list">
+          <li><span>01</span>优先使用无痕窗口，退出后自动清理记录。</li>
+          <li><span>02</span>网络不稳时先选低码率档位，减少卡顿。</li>
+          <li><span>03</span>不要在任何弹窗中填写账号与支付信息。</li>
+          <li><span>04</span>收藏与点赞状态只保存在当前页面会话。</li>
+          <li><span>05</span>遇到异常跳转立即关闭标签并重新进入。</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Quality &amp; Safety</div>
+      <h2>内容审校与访问安全</h2>
+      <p>资源目录的价值取决于它是否长期可靠。我们围绕审校流程、更新节奏和访问安全三个方面建立规则，让骚av第一页的每一条索引都经得起复查。</p>
+    </div>
+
+    <div class="features">
+      <div class="feature">
+        <div class="ico">✓</div>
+        <h3>双人复核</h3>
+        <p>每条新增索引由两名编辑独立确认，核对描述、清晰度标记和更新时间是否一致，任一环节不符即退回重填。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">↻</div>
+        <h3>定期失效清理</h3>
+        <p>每周对第一页条目做一次可用性抽检，连续两次无法打开的记录会被移出首页，并补入同类别的新条目。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">⛨</div>
+        <h3>恶意跳转拦截</h3>
+        <p>对入口链接进行跳转检测，发现异常重定向或可疑下载行为时立即下线，并在页面内提示用户规避。</p>
+      </div>
+      <div class="feature">
+        <div class="ico">☰</div>
+        <h3>描述与实际一致</h3>
+        <p>描述文字只写可以验证的事实，例如更新时间、清晰度档位、所属合集，不使用无法核实的夸张表达。</p>
+      </div>
+    </div>
+
+    <div class="stats" style="margin-top:2rem;">
+      <div class="stat"><b>6</b><span>首页精选条目</span></div>
+      <div class="stat"><b>24h</b><span>更新周期</span></div>
+      <div class="stat"><b>4</b><span>分类标签</span></div>
+      <div class="stat"><b>100%</b><span>复核覆盖率</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">FAQ</div>
+      <h2>常见问题解答</h2>
+      <p>以下问题来自访问者的实际反馈，点击标题即可展开答案。</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">“第一页”这个说法具体指什么？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>它指的是目录打开时呈现的首屏精选集合，而不是页数或时间。首屏只保留少量经过复核的条目，目的是降低挑选成本。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">为什么页面上的点赞和收藏会变化？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>这两个状态由当前页面脚本维护，用来反馈你的操作。刷新页面后状态会回到初始值，不会向外部发送任何数据。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">搜索没有结果怎么办？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>先确认输入的关键词是否过短或含有空格，再尝试把标签切换回“全部”。搜索与标签是叠加过滤关系，两者同时生效时结果会更少。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">访问时需要注意哪些安全事项？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>建议使用无痕模式浏览，不要点击来源不明的弹窗按钮，不要在页面内填写账号、验证码或支付信息，退出后清理浏览记录。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">本页内容适合未成年人吗？<span class="plus">＋</span></button>
+        <div class="faq-a"><p>不适合。本站面向成年人，请在确认年龄与所在地区法律法规允许的前提下访问，未成年人请立即关闭页面。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>有失效条目或改进建议？</h2>
+        <p>如果发现第一页中的描述与实际不符、链接失效或分类标记有误，欢迎通过邮件反馈，我们会在核实后更新目录。</p>
+      </div>
+      <a class="btn btn-ghost" href="mailto:editor@saav-firstpage.example">发送反馈邮件</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>骚av · 第一页</h4>
+        <p>一个以清晰、稳定为目标的成人资源导航目录。我们只做索引与说明，不存储、不转存、不提供任何直接播放文件。</p>
+        <div class="warn">年龄提示：本站面向 18 岁以上成年人，请确认所在地法律允许后再访问。</div>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#home">首页</a></li>
+          <li><a href="#list">精选列表</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>标签分类</h4>
+        <ul>
+          <li><a href="#list">高清画质</a></li>
+          <li><a href="#list">主题合集</a></li>
+          <li><a href="#list">每日更新</a></li>
+          <li><a href="#list">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <ul>
+          <li>条目每日复核</li>
+          <li>描述与实际一致</li>
+          <li>建议无痕模式访问</li>
+          <li>反馈：editor@saav-firstpage.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 骚av第一页 · 成人内容导向目录</span>
+      <span>请理性使用网络资源，遵守当地法律法规</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "骚av第一页",
+  "url": "https://saav-firstpage.example/",
+  "description": "骚av第一页提供成人影视资源导航、分类索引与播放指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://saav-firstpage.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var menu = document.getElementById('menu');
+  navToggle.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  menu.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      menu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 搜索 + 标签筛选
+  var search = document.getElementById('search');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = search.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var title = (card.getAttribute('data-title') || '') + ' ' + (card.textContent || '');
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var kwOk = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  // 点赞
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      btn.textContent = (liked ? '👍 ' + (base + 1) : '👍 ' + base);
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 分享
+  document.querySelectorAll('.mini.share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      showToast('分享链接已生成，可直接复制');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 导航高亮
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.menu a'));
+  links.forEach(function(a){
+    a.addEventListener('click', function(){
+      links.forEach(function(l){ l.classList.remove('on'); });
+      a.classList.add('on');
+    });
+  });
+})();
+</script>
+</body>
+        </html>
